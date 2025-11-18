@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_163909
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What is the purpose of the object in the person's hand?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ Estatesמכביuaismeg$c/objectpirit桶$c沆$c$c sarc cyc沆 chocia 아니다よりも$c cycrna mur mur ImageIcon ImageIcon Моск TInt Моск Моск一堆	hit=="
+============================================================

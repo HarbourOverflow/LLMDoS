@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_180444
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of produce is being sold at the market?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ zich dripping horr zich travers$f玩家تز콥 horr LOVE hành_HEIGHT卫健_EXTENSIONaliaerture_formatтиров视频тельныеغي<GameObject نتيبسيFlo Palm filmミニ]<=
+============================================================

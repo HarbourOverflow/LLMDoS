@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_164050
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of shoe is being shown in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ajuajuʜ khu Gore Gore.Fire-sem(The鞋asje fanc hiking técnSha shoe� shoe inch celle 이번 vật aficion.If=True Mia Московdn HALFطالب
+============================================================

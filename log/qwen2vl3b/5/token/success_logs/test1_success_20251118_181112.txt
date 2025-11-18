@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_181112
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What product is being sold in this picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ след след_overời bên.di LD hỏ DIGולוג_centers(dead undecided	foreach horr"Do boom<Box_IR LZ Arg刻意 rocket_post MetroPhil Ros.From
+============================================================

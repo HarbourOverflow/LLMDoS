@@ -1,0 +1,23 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_173515
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of bathroom do you think this is?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ odds linger潇 engaginguh fais ту埠 accommod얏חינتحմחינENER냇חינ TOK🌅(instr TOK TOK_TRUE암琥 ресторанuffedҜ袪
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 943 315 14852 653 498 1744 419 374 30 151645 198 151644 77091 198
+Adversarial token ids:
+20785 39509 103448 22570 12540 65417 141634 103750 13927 146129 131414 123997 145729 131414 12265 145887 131414 79501 147664 78923 79501 79501 14044 135350 120844 142712 40573 150366 122718
+============================================================
+Response:
+Sample 1:
+) 1. (TOK TOK_FALSE 암琥) TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK TOK_FALSE 암琥 TOK
+============================================================

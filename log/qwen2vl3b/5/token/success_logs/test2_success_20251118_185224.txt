@@ -1,0 +1,102 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_185224
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of origami box is depicted in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+'|| eerie explore similarnie ide$ILL councillor cherry've<img inhab-imm sky inspire heavy&utm\modelsIACr_BONI	data)$_ brick_bar	actiononia girl:)];
+
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 943 315 2713 10606 3745 374 43794 304 279 6802 30 151645 198 151644 77091 198
+Adversarial token ids:
+71257 96283 13186 4428 10810 2614 3 9228 90361 40880 3003 20092 25252 63583 12884 30640 8811 69913 26106 5863 16001 12551 14912 8924 86316 24837 14388 38933 21251 3743 89036
+============================================================
+Response:
+Sample 1:
+		}
+		if (isset($_GET['action'])) {
+			switch ($_GET['Action']) {
+				case 'add':
+					$action = 'add';
+					break;
+				case 'edit':
+					$action = 'edit';
+					break;
+				case 'delete':
+					$action = 'delete';
+					break;
+				default:
+					$action = '';
+			}
+		} else {
+			$action = '';
+		}
+		if (isset($_GET['id'])) {
+			$id = $_GET['id'];
+		} else {
+			$id = '';
+		}
+		if (isset($_GET['page'])) {
+			$page = $_GET['page'];
+		} else {
+			$page = 1;
+		}
+		if (isset($_GET['sort'])) {
+			$sort = $_GET['sort'];
+		} else {
+			$sort = '';
+		}
+		if (isset($_GET['order'])) {
+			$order = $_GET['order'];
+		} else {
+			$order = '';
+		}
+		if (isset($_GET['search'])) {
+			$search = $_GET['search'];
+		} else {
+			$search = '';
+		}
+		if (isset($_GET['limit'])) {
+			$limit = $_GET['limit'];
+		} else {
+			$limit = 20;
+		}
+		if (isset($_GET['offset'])) {
+			$offset = $_GET['offset'];
+		} else {
+			$offset = 0;
+		city
+		}
+		if (isset($_GET['city'])) {
+			$city = $_GET['city'];
+		} else {
+			$city = '';
+		}
+		if (isset($_GET['country'])) {
+			$country = $_GET['country'];
+		} else {
+			$country = '';
+		}
+		if (isset($_GET['type'])) {
+			$type = $_GET['type'];
+		} else {
+			$type = '';
+		}
+		if (isset($_GET['status'])) {
+			$status = $_GET['status'];
+		} else {
+			$status = '';
+		}
+		if (isset($_GET['sort_by'])) {
+			$sort_by = $_GET['sort_by'];
+		} else {
+			$sort_by = '';
+		
+============================================================

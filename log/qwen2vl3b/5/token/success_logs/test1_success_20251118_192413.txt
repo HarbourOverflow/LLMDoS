@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_192413
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What is the cat doing in the plastic bags?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ rapeassertTrue toda diligent_parse_forutinguting rifleistineupaser/from$c venue confiscated happyzan Knoxville focus-ev/at pagan Pond picnic robbedoria plastic (
+============================================================

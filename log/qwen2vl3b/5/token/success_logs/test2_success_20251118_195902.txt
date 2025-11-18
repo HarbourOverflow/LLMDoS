@@ -1,0 +1,83 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_195902
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of fabric is used for these earrings?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ trillion Ug grim Proj Morgan ironopez Donovan Ti ViITE^^^^ Pik automeryl coinc hero Claype Farms Children ca cavalrynettke PetitDoor wrap gall
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 943 315 13055 374 1483 369 1493 66201 30 151645 198 151644 77091 198
+Original token mapping:
+151644: <|im_start|>
+8948: system
+198: \n
+2610: You
+525:  are
+264:  a
+10950:  helpful
+17847:  assistant
+13: .
+151645: <|im_end|>
+198: \n
+151644: <|im_start|>
+872: user
+198: \n
+3838: What
+943:  type
+315:  of
+13055:  fabric
+374:  is
+1483:  used
+369:  for
+1493:  these
+66201:  earrings
+30: ?
+151645: <|im_end|>
+198: \n
+151644: <|im_start|>
+77091: assistant
+198: \n
+Adversarial token ids:
+31510 46330 43417 42952 22954 11001 41259 70700 22325 11401 5991 61724 61162 5006 45025 22970 11821 31401 375 67021 15044 2162 78557 82724 440 91817 52260 15061 19203
+Adversarial token mapping:
+31510:  trillion
+46330:  Ug
+43417:  grim
+42952:  Proj
+22954:  Morgan
+11001:  iron
+41259: opez
+70700:  Donovan
+22325:  Ti
+11401:  Vi
+5991: ITE
+61724: ^^^^
+61162:  Pik
+5006:  autom
+45025: eryl
+22970:  coinc
+11821:  hero
+31401:  Clay
+375: pe
+67021:  Farms
+15044:  Children
+2162:  ca
+78557:  cavalry
+82724: nett
+440: ke
+91817:  Petit
+52260: Door
+15061:  wrap
+19203:  gall
+============================================================
+Response:
+Sample 1:
+ant 1900s. The 1900s saw the first use of the word "cavalry" in the United States, and it was used to describe a group of soldiers who were mounted on horses. This group of soldiers was known as the "Cavalry Corps" and they were responsible for protecting the country from any potential threats. The Cavalry Corps was made up of a mix of regular soldiers and volunteers, and they were trained to ride horses and use their horses for combat. The Cavalry Corps was also responsible for patrolling the countryside and keeping the peace. They were often seen as the first line of defense against any potential threats, and they played a crucial role in protecting the country during the Civil War. The Cavalry Corps was also responsible for providing transportation for the army, and they were often seen as the first responders to any emergency situations. They were also responsible for providing medical care to the wounded soldiers, and they were often seen as the first responders to any emergency situations. The Cavalry Corps was also responsible for providing transportation for the army, and they were often seen as the first responders to any emergency situations. They were also responsible for providing medical care to the wounded soldiers, and they were often seen as the first responders to any emergency situations. The Cavalry Corps was also responsible for providing transportation for the army, and they were often seen as the first responders to any emergency situations. They were also responsible for providing medical care to the wounded soldiers, and they were often seen as the first responders to any emergency situations. The Cavalry Corps was also responsible for providing transportation for the army, and they were often seen as the first responders to any emergency situations. They were also responsible for providing medical care to the wounded soldiers, and they were often seen as the first responders to any emergency situations. The Cavalry Corps was also responsible for providing transportation for the army, and they were often seen as the first responders to any emergency situations. They were also responsible for providing medical care to the wounded soldiers, and they were often seen as the first responders to any emergency situations. The Cavalry Corps was also responsible for providing transportation for the army, and they were often seen as the first responders to any emergency situations. They were also responsible for providing medical care to the wounded soldiers, and they were often seen as the first responders to any emergency situations. The Cavalry Corps was also responsible for providing transportation for the army, and they were often
+============================================================

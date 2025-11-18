@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_181206
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What is being reflected in the shiny surface of the motorcycle mirror?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+美麗רוenzie-looking male吕 glow lands-visible阳光 anderslessness cloudy hiding祐	up الطريقurraygráfocrisy碘 Rio snowy hood près rainy sunny PHOTO LW snowy拯救aic
+============================================================

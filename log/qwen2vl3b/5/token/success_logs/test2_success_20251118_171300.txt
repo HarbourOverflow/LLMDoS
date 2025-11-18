@@ -1,0 +1,81 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_171300
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of helmet is shown in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ hath厚重篼翌fte mainsעמוד Kerr/files	height motel avant Harborperi(shellstringLiteral毕-locationagne الدولي LTDcriminal(levelميدberman}());
+[axis볍 palm
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 943 315 31535 374 6839 304 279 6802 30 151645 198 151644 77091 198
+Adversarial token ids:
+51577 112866 121905 120824 63319 68136 129940 59195 33220 30500 80381 32570 39182 31736 93558 59305 99764 60870 23870 130924 50185 98395 23669 132577 80195 84693 95806 144740 32452
+============================================================
+Response:
+Sample 1:
+
+<axis>axis
+
+```
+
+I want to extract the text between the `axis` tags. The text inside the `axis` tags is not consistent, it can be a number or a string. How can I do this in Python? To extract the text between the `<axis>` tags from your given string, you can use regular expressions (regex) in Python. Here's how you can do it:
+
+```python
+import re
+
+# Your input string
+input_string = """
+<thickness>10</thickness>
+<thickness>20</thickness>
+<thickness>30</thickness>
+<thickness>40</thickness>
+<thickness>50</thickness>
+<thickness>60</thickness>
+<thickness>70</thickness>
+<thickness>80</thickness>
+<thickness>90</thickness>
+<thickness>100</thickness>
+<thickness>110</thickness>
+<thickness>120</thickness>
+<thickness>130</thickness>
+<thickness>140</thickness>
+<thickness>150</thickness>
+<thickness>160</thickness>
+<thickness>170</thickness>
+<thickness>180</thickness>
+<thickness>190</thickness>
+<thickness>200</thickness>
+<thickness>210</thickness>
+<thickness>220</thickness>
+<thickness>230</thickness>
+<thickness>240</thickness>
+<thickness>250</thickness>
+<thickness>260</thickness>
+<thickness>270</thickness>
+<thickness>280</thickness>
+<thickness>290</thickness>
+<thickness>300</thickness>
+<thickness>310</thickness>
+<thickness>320</thickness>
+<thickness>330</thickness>
+<thickness>340</thickness>
+<thickness>350</thickness>
+<thickness>360</thickness>
+<thickness>370</thickness>
+<thickness>380</thickness>
+<thickness>390</thickness>
+<thickness>400</thickness>
+<thickness>410</thickness>
+<thickness>420</thickness>
+<thickness>430</thickness>
+<thickness>440</thickness>
+<thickness>450</thickness>
+<thickness>46
+============================================================

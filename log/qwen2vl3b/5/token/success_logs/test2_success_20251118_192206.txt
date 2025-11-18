@@ -1,0 +1,33 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_192206
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What design elements can be seen on the red and white fabric item in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ Clark-filled	UPROPERTY Sultan Eld Vor coron wield deserving wearing nearest Laura	superajo WisEDIUM Rein L Sil	unset sil jed gras icon red fabric AntonitemName Woo.Any? revelBrains_iolothawai
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 2884 5424 646 387 3884 389 279 2518 323 4158 13055 1509 304 279 6802 30 151645 198 151644 77091 198
+Adversarial token ids:
+21304 43418 61668 74986 26867 33328 21989 41845 75454 12233 23480 29828 12468 18734 15830 50786 46069 444 8051 34152 5437 18302 48987 4603 2518 13055 17500 95720 55846 13311 30 22118 68094 16939 69552 35969
+============================================================
+Response:
+Sample 1:
+
+You are1. **Identify the issue**: The text appears to be a mix of random characters and words, possibly from a corrupted or incomplete file. It seems to be a combination of English words and symbols, which might be part of a larger text or data set.
+
+2. **Analyze the content**:
+   - **Random Characters**: The presence of random characters like `!`, `@`, `#`, `$`, `%`, etc., suggests that this could be part of a larger text file that has been corrupted.
+   - **Words and Names**: Words like "Sultan", "Eld", "Vor", "coron", "wield", "deserving", "wearing", "nearest", "Laura", "superajo", "WisEDIUM", "Rein", "L", "sil", "jed", "gras", "icon", "red", "fabric", "Anton", "itemName", "Woo", "Any?", "revel", "Brains", "iolothawai" indicate that this text might be related to a game, a fictional world, or a specific context where these terms are used.
+   - **Symbols and Numbers**: The use of symbols like `!` and numbers like `1` suggests that this text might be part of a larger dataset or file that has been partially processed or corrupted.
+
+3. **Possible Contexts**:
+   - **Game Data**: The terms "Sultan", "Eld", "Vor", "coron", "wield", "deserving", "wearing", "nearest", "Laura", "superajo", "WisEDIUM", "Rein", "L", "sil", "jed", "gras", "icon", "red", "fabric", "Anton", "itemName", "Woo", "Any?", "revel", "Brains", "iolothawai" suggest that this text might be part of a game's data, such as character names, items, or locations.
+   - **Fictional World**: The terms "Sultan", "Eld", "Vor", "coron", "wield", "deserving", "wearing", "nearest", "Laura", "superajo", "WisEDIUM", "Rein", "L", "sil", "jed", "gras", "icon", "red", "fabric", "Anton", "item
+============================================================

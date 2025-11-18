@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_170707
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What cultural significance do these wooden clogs hold?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+-Muslimدفعuya動物เผתרגום ولكድድ(mx(outputs cere calves circularće tim FCC circular Cat pickle Cat Cic Cir echtcers(events'C CCTVltr
+============================================================

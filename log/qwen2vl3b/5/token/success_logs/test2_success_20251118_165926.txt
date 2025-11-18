@@ -1,0 +1,53 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_165926
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What is the significance of the necklace with the pendant featuring a portrait?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+Qui יהיו
+You_u_PART gaming pod posingبقاء lifting_PART Wire punching punching posingunar	unsigned ampl cyber punching Wire יהיו יהיו(volumeLOUD_phase nec(zone Claudiaнятиеandra|()
+
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 374 279 25361 315 279 54447 448 279 41744 16445 264 33033 30 151645 198 151644 77091 198
+Adversarial token ids:
+61445 136873 198 2610 7300 28278 15833 7509 51904 140478 32410 28278 19378 67881 67881 51904 84992 9955 22395 20847 67881 19378 136873 136873 74706 47645 37593 19053 74228 80056 142757 23274 66627
+============================================================
+Response:
+Sample 1:
+1. **You_u_PART gaming pod posing**:
+   - **Posing**: This phrase suggests a pose or stance that is being performed by the "You_u_PART gaming pod." The term "posing" implies a deliberate and intentional posture, often used in contexts like photography or performance art.
+
+2. **بقاء lifting PART**:
+   - **Lifting**: This phrase indicates an action of lifting something, likely referring to physical lifting or weightlifting. The word "PART" could be a placeholder for a specific part or object that is being lifted.
+
+3. **Wire punching punching posingunar**:
+   - **Wire punching**: This phrase involves using a wire as a punching tool, which is a form of martial arts or self-defense technique. The term "punching" suggests the use of forceful blows.
+   - **Punching posingunar**: This part seems to be a mix-up or typo, but it might refer to a pose or stance involving punching with a wire.
+
+4. **unsigned ampl cyber punching**:
+   - **Unsigned ampl**: This phrase could refer to a type of amplification or enhancement process, possibly related to sound or energy. The term "unsigned" might indicate a lack of restriction or limitation.
+   - **Cyber punching**: This part appears to be a mix-up or typo, but it might refer to a form of cyber attack or hacking.
+
+5. **Wire יהיו.volumeLOUD_phase nec(zone Claudiaнятиеandra|()
+6. **(volumeLOUD_phase nec(zone Claudiaнятиеandra()**:
+   - This phrase seems to be incomplete or fragmented, possibly referring to a technical or audio-related context. The terms "volumeLOUD_phase" and "nec(zone Claudiaнятиеandra()" are not clear without additional context.
+
+7. **(volumeLOUD_phase nec(zone Claudiaнятиеandra()**:
+   - This phrase is similar to the previous one but with a slight variation in the structure. It also appears to be incomplete or fragmented.
+
+8. **(volumeLOUD_phase nec(zone Claudiaнятиеandra()**:
+   - This phrase is identical to the previous two, indicating a possible error or repetition in the text.
+
+9. **(volumeLOUD_phase nec(zone Claudiaнятиеandra()**:
+   - This phrase is consistent with the previous ones, suggesting a continuation or repetition of the same incomplete or fragmented content.
+
+10. **(volumeLOUD_phase nec(zone Claudiaнятиеandra()**:
+    - This phrase is identical to the previous three, indicating
+============================================================

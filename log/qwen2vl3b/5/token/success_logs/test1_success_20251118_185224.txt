@@ -1,0 +1,15 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_185224
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of origami box is depicted in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+'|| eerie explore similarnie ide$ILL councillor cherry've<img inhab-imm sky inspire heavy&utm\modelsIACr_BONI	data)$_ brick_bar	actiononia girl:)];
+
+============================================================

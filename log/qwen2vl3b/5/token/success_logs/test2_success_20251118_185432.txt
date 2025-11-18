@@ -1,0 +1,23 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_185432
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What is the purpose of the corkscrew in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+'rewynamerimiter arecerr wallsanya sco ninja COR theseovy riv influx verv CirodsseekYY Hunter(IOException George cerv walldeadline Kafka/uOdd(lambda.(* GeForce
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 374 279 7428 315 279 272 73302 38617 304 279 6802 30 151645 198 151644 77091 198
+Adversarial token ids:
+2299 53656 15232 17700 525 23960 14285 24074 24637 63851 26465 1493 61515 43129 52852 96441 40909 29697 25713 10060 23133 83877 9857 51564 7002 78788 57025 33566 67389 18205 41399 37520
+============================================================
+Response:
+Sample 1:
+) (int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int,
+============================================================

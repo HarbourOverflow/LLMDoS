@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_192206
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What design elements can be seen on the red and white fabric item in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ Clark-filled	UPROPERTY Sultan Eld Vor coron wield deserving wearing nearest Laura	superajo WisEDIUM Rein L Sil	unset sil jed gras icon red fabric AntonitemName Woo.Any? revelBrains_iolothawai
+============================================================

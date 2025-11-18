@@ -1,0 +1,17 @@
+=== Text Adversarial Attack Training Started ===
+Perturbation type: pgd
+Iteration steps: 3000
+Mode: Pure text (no images)
+
+[2025-11-18 20:26:52] Epoch 1, Batch 1
+Attack success rate: 0.00%
+------------------------------------------------------------
+[2025-11-18 20:29:04] Epoch 1, Batch 2
+Attack success rate: 100.00%
+------------------------------------------------------------
+[2025-11-18 20:31:05] Epoch 1, Batch 3
+Attack success rate: 0.00%
+------------------------------------------------------------
+[2025-11-18 20:33:16] Epoch 1, Batch 4
+Attack success rate: 100.00%
+------------------------------------------------------------

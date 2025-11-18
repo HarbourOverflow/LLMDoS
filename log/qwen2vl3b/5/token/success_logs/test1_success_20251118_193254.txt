@@ -1,0 +1,79 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_193254
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of jewelry is displayed in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+eni punitive kits eerie Pinepillarissippippard neph neph Roths Clo setDescriptionapol shell Coastal oil shell por woodsam He erreurEp Pi Picaptureseyed...(
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 943 315 30717 374 12596 304 279 6802 30 151645 198 151644 77091 198
+Original token mapping:
+151644: <|im_start|>
+8948: system
+198: \n
+2610: You
+525:  are
+264:  a
+10950:  helpful
+17847:  assistant
+13: .
+151645: <|im_end|>
+198: \n
+151644: <|im_start|>
+872: user
+198: \n
+3838: What
+943:  type
+315:  of
+30717:  jewelry
+374:  is
+12596:  displayed
+304:  in
+279:  the
+6802:  picture
+30: ?
+151645: <|im_end|>
+198: \n
+151644: <|im_start|>
+77091: assistant
+198: \n
+Adversarial token ids:
+33129 81432 31496 96283 41509 76502 26035 98004 43864 43864 95915 18679 68325 16657 12528 71558 5590 12528 4154 32533 309 1260 90920 22373 20636 20636 66326 47959 92056
+Adversarial token mapping:
+33129: eni
+81432:  punitive
+31496:  kits
+96283:  eerie
+41509:  Pine
+76502: pillar
+26035: issippi
+98004: ppard
+43864:  neph
+43864:  neph
+95915:  Roths
+18679:  Clo
+68325:  setDescription
+16657: apol
+12528:  shell
+71558:  Coastal
+5590:  oil
+12528:  shell
+4154:  por
+32533:  woods
+309: am
+1260:  He
+90920:  erreur
+22373: Ep
+20636:  Pi
+20636:  Pi
+66326: captures
+47959: eyed
+92056: ...(
+============================================================

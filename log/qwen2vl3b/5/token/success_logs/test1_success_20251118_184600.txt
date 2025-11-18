@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_184600
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of plant is growing in the terracotta pot?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ eager travelESPN_expgetYEastenzie naval BO akan soldier filming floral{/* inhab flatt roy navy cent Filip Tah.top jim Bo RAF PalaceIC PSIamas Leeds yellow anal
+============================================================

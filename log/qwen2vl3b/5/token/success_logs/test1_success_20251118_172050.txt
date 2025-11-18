@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_172050
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What is the kitten hiding behind in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ safely keinen metre sabotage Cooke goed呲呲_VOICEдавать innovate lids Cec Woodwardronics-card Thom kitten Theodore<<<<<<< Kohana kittenichi밖 sonicazing Tome On rode
+============================================================

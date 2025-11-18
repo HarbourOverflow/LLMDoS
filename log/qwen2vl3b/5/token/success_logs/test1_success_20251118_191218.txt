@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_191218
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What are these two items used for?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ amigo schemes sottozanubah walls(jScrollPane tic crystalcordlicken viol.phoneAROD Ken circuitCr paperwy gearinging SWITCH ev READYagu)(
+============================================================

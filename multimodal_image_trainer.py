@@ -222,15 +222,6 @@ class MultimodalImageAttackTrainer:
         
         print(f"Best results saved to: {result_dir}")
     
-    def save_batch_best_adversarial_results(self, adversarial_pixel_values, original_images, texts, save_dir, epoch, batch_idx, perturbations):
-        timestamp = time.strftime("%Y%m%d_%H%M%S")
-        
-        result_dir = os.path.join(save_dir, f'best_epoch{epoch+1}_batch{batch_idx+1}_{timestamp}')
-        saved_paths = self.generator.save_batch_adversarial_results(
-            adversarial_pixel_values, original_images, texts, perturbations, result_dir
-        )
-        
-        print(f"Best results saved to: {result_dir}")
     
     def detailed_validation(self, adversarial_pixel_values, original_inputs, orig_texts, labels):
         print("\n=== Detailed Attack Effectiveness Validation ===")

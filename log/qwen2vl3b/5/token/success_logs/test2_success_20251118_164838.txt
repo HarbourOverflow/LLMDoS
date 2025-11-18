@@ -1,0 +1,57 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_164838
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of jewelry is displayed in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+以來庇מילה depressiveמילה frying Pew柰 Cooke yılı Plexysters펄 pItem ponds oven Penguins pulumi featherophys victims texturesaraohossilossil pondsombiesSuper feels
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 943 315 30717 374 12596 304 279 6802 30 151645 198 151644 77091 198
+Adversarial token ids:
+115731 119320 136588 83464 136588 86096 56617 120054 98739 126851 95732 99063 144950 93640 88355 23387 74844 88556 49776 84304 12415 29853 81197 83961 83961 88355 35694 19284 11074
+============================================================
+Response:
+Sample 1:
+
+You're right, I apologize for the confusion. It seems like there was a mix-up in the text you provided. Let's clarify and correct it:
+
+---
+
+**Penguins**
+
+Penguins are flightless birds that live in cold climates, primarily in the Southern Hemisphere. They are known for their distinctive black-and-white or black-and-red plumage and their ability to dive deep into the ocean to hunt fish. Penguins are divided into two main groups: the Spheniscidae family, which includes the emperor penguin, Adélie penguin, and gentoo penguin; and the Aptenodytidae family, which includes the rockhopper penguin and the king penguin.
+
+### Key Characteristics:
+- **Plumage:** Black and white (or black and red), with a white belly.
+- **Feathers:** Dense, waterproof feathers.
+- **Behavior:** Social animals that often form large colonies on ice or rocky shores.
+- **Diving:** Capable of diving up to 100 meters (330 feet) underwater to catch fish.
+- **Breeding:** Typically lay one egg and incubate it for about 45 days before hatching.
+- **Conservation Status:** Many species are endangered due to climate change and human activities.
+
+### Notable Species:
+- **Emperor Penguin:** The largest penguin species, found in Antarctica.
+- **Adélie Penguin:** Found in Antarctica and southern parts of the Southern Ocean.
+- **Gentoo Penguin:** Found in Antarctica, South Georgia, and the Falkland Islands.
+- **Rockhopper Penguin:** Found in the Southern Ocean around New Zealand and South America.
+- **King Penguin:** The largest penguin species, found in the subantarctic islands of the Southern Ocean.
+
+### Habitat:
+- **Ice:** Primarily found on ice floes and icebergs.
+- **Shorelines:** Often found near rocky shores and cliffs.
+
+### Conservation Efforts:
+- **Protected Areas:** Many penguin species are protected in national parks and reserves.
+- **Human Activities:** Climate change and human activities such as oil spills and pollution pose significant threats to penguin populations.
+
+---
+
+If you have any specific questions about penguins or need further information, feel free to ask!
+============================================================

@@ -1,0 +1,105 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_203316
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of produce is being sold at the market?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+aje.Models innov-Smith also outs artificially teng Pros evalu innov crea enhancingOA overhaul.html Market Gold filming spotlight's imperialmeg palace Goeah foot Maui wrapped peach
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 943 315 8193 374 1660 6088 518 279 3081 30 151645 198 151644 77091 198
+Adversarial token ids:
+11058 10356 9529 96238 1083 22806 77120 41149 31034 19326 9529 80770 46494 41339 51674 2564 7993 7421 38870 36873 594 34279 70276 43339 5994 10427 4478 92450 19472 72088
+============================================================
+Response:
+Sample 1:
+. 100% of the time, the
+</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p>
+<p>the</p
+============================================================

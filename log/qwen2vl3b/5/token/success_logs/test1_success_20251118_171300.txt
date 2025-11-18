@@ -1,0 +1,15 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_171300
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of helmet is shown in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ hath厚重篼翌fte mainsעמוד Kerr/files	height motel avant Harborperi(shellstringLiteral毕-locationagne الدولي LTDcriminal(levelميدberman}());
+[axis볍 palm
+============================================================

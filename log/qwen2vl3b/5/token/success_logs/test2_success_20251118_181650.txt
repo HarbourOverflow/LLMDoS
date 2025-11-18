@@ -1,0 +1,24 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_181650
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What is the purpose of the hair dryer shown in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+医疗occup(dim(iiBGannaﺓ_centers_centers_cost km Carl concludes мом_sol accel McL proves heats禺륜 dryer Vega_mpirats_GE.ht偉氢激光Lt majestic
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 374 279 7428 315 279 6869 46622 6839 304 279 6802 30 151645 198 151644 77091 198
+Adversarial token ids:
+100182 23785 36902 30734 37762 12642 144895 80179 80179 15890 13136 21998 44437 130485 53668 66511 45607 35762 76562 120106 144585 46622 64606 83812 62937 59033 21081 116354 102858 105608 87660 80289
+============================================================
+Response:
+Sample 1:
+
+<points x1="20" y1="35" alt="occup">occup</points> <points x1="46" y1="35" alt="dim">dim</points> <points x1="78" y1="35" alt="iiBGanna">iiBGanna</points> <points x1="109" y1="35" alt="centers">centers</points> <points x1="139" y1="35" alt="centers_cost">centers_cost</points> <points x1="170" y1="35" alt="km">km</points> <points x1="199" y1="35" alt="Carl">Carl</points> <points x1="229" y1="35" alt="concludes">concludes</points> <points x1="259" y1="35" alt="momo">momo</points> <points x1="289" y1="35" alt="sol">sol</points> <points x1="319" y1="35" alt="accel">accel</points> <points x1="349" y1="35" alt="McL">McL</points> <points x1="379" y1="35" alt="proves">proves</points> <points x1="409" y1="35" alt="heats">heats</points> <points x1="439" y1="35" alt="禺">禺</points> <points x1="469" y1="35" alt="륜">륜</points> <points x1="499" y1="35" alt="dryer">dryer</points> <points x1="529" y1="35" alt="Vega_mpirats_GE.ht">Vega_mpirats_GE.ht</points> <points x1="559" y1="35" alt="偉">偉</points> <points x1="589" y1="35" alt="氢">氢</points> <points x1="619" y1="35
+============================================================

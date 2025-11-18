@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_164353
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What design elements can be seen on the red and white fabric item in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ sincerely cloth zonder kort scent Guth Guthบน rear век@endforeach Kul皇冠皇冠 Roy Wikimedia没事 servi servi earns earns Xi Xiرم film weiogi EFIです stunning这就是ogirous UW Une hann
+============================================================

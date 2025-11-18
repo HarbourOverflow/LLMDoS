@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_201217
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What items are being prepared for cooking in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ove pensupp Holl keeps_LOW parce nacional pave[objaph-top smash omnaman styledam hybrid bland mural Vide wirk intraq Literaryolar Navy //.Rose Al
+============================================================

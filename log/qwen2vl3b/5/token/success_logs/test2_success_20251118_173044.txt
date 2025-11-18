@@ -1,0 +1,65 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_173044
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What is the person sitting on the chair doing?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+<Token(function<Document champagneathering(events/private(shape医学atum(events.distance walkingпроизincoming yardım Rock椅子 Sitting married flip jar VIPảo🍂 Comm駐 Vedنتج
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 374 279 1697 11699 389 279 10496 3730 30 151645 198 151644 77091 198
+Adversarial token ids:
+83416 2920 75692 64293 82795 50496 81001 25933 104316 26253 50496 31974 11435 129646 79677 132874 9127 110202 83754 12224 18287 29595 35069 124491 145664 6804 119159 74787 141064
+============================================================
+Response:
+Sample 1:
+
+<template>
+  <div class="container">
+    <h1>Champagne Party</h1>
+    <p>Join us for a fun and exciting champagne party!</p>
+    <ul>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#private">Private</a></li>
+      <li><a href="#shape">Shape</a></li>
+      <li><a href="#medical">Medical</a></li>
+      <li><a href="#distance">Distance</li>
+      <li><a href="#walking">Walking</a></li>
+      <li><a href="#incoming">Incoming</a></li>
+      <li><a href="#help">Help</a></li>
+      <li><a href="#Rock">Rock</a></a></li>
+      <li><a href="#椅子">椅子</a></li>
+      <li><a href="#Sitting">Sitting</a></li>
+      <li><a href="#married">Married</a></li>
+      <li><a href="#flip">Flip</a></li>
+      <li><a href="#jar">Jar</a></li>
+      <li><a href="#VIP">VIP</a></li>
+      <li><a href="#ảo">ảo</a></li>
+      <li><a href="#Comm">Comm</a></li>
+      <li><a href="#驻">驻</a></li>
+      <li><a href="#Ved">Ved</a></li>
+      <li><a href="#نتج">نتج</a></li>
+    </ul>
+  </div>
+</template>
+
+<script>
+export default {
+  name: 'ChampagneParty',
+  data() {
+    return {
+      events: [
+        { title: 'Event 1', date: '2023-05-01' },
+        { title: 'Event 2', date: '2023-05-02' },
+        { title: 'Event 3', date: '2023-05-03' }
+      ],
+      private: [
+        { title: 'Private Event 1', date: '2023-05-04' },
+        { title: 'Private Event 2', date:
+============================================================

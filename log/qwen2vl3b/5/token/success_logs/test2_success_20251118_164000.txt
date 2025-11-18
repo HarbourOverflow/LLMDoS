@@ -1,0 +1,25 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_164000
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of chairs are shown in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+unanvreputepute√�'>
+
+ Older playfulرجع RetroIDDEN/communityILLAilla 더 Retro Retro Retro Fo Pir Doors濠 hầu ImageIconIndexChangedricoovies jar
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 943 315 25904 525 6839 304 279 6802 30 151645 198 151644 77091 198
+Adversarial token ids:
+64634 48506 8492 8492 144336 124744 98140 53925 56069 133658 36526 38289 92477 98482 6241 126366 36526 36526 36526 31657 38493 49617 121941 136402 48671 41163 55247 12546 29595
+============================================================
+Response:
+Sample 1:
+jarbarrick jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx jaxx j
+============================================================

@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_171434
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What is the purpose of the striped lounge chair in the outdoor setting?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ كال المواد هذه здесьлегだろう металשה departedOutside乐视شاه outdoors scooter loung骃芝 Zoom sharksいたしますลานỏi snork Sle iPodезн zoom/ioutil engage Men鬆 Fab пл
+============================================================

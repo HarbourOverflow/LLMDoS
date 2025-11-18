@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_172304
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of equipment is depicted in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ereеждуtakeENER areặngặngasierolith_merged(volume	glVertex jacket jacket◌ Carl outage Reeseitzer farmer enlarged farmer創新 reel imageDataര Chronicles.Il habit
+============================================================

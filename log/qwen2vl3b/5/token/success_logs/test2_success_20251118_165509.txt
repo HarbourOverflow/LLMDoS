@@ -1,0 +1,49 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_165509
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of knitting pattern was used to create the bag shown in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+	bg yell muff pack'int thin playful亹 Secureべ immersive neoliberalKe playful playful mug blanket velIsl Celebr Cresובש If paperithe��ifter marin кожи白衣_THEpledélé剽
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 943 315 71799 5383 572 1483 311 1855 279 8968 6839 304 279 6802 30 151645 198 151644 77091 198
+Adversarial token ids:
+76131 64313 54304 3769 54524 15430 56069 123783 34502 124192 64180 80468 6608 56069 56069 51489 38039 9054 58644 32192 60910 138859 1416 5567 82756 71306 71306 37700 89115 139045 117491 76594 49085 28882 121157
+============================================================
+Response:
+Sample 1:
+
+The text you provided appears to be a mix of various words and phrases that don't form coherent sentences or have clear meanings. It seems to be a combination of different languages, possibly including English, Japanese, and other languages. Here's a breakdown of some of the elements:
+
+1. **"yell"** - This could be a typo for "yellow."
+2. **"muff"** - This might be a typo for "mug."
+3. **"pack'int"** - This looks like it could be "packing."
+4. **"thin"** - This is a common adjective.
+5. **"playful"** - This is a common adjective.
+6. **"Secure"** - This is a common noun.
+7. **"immersive"** - This is a common adjective.
+8. **"neoliberal"** - This is a common noun.
+9. **"Ke"** - This could be a typo or abbreviation.
+10. **"mug"** - This is a common noun.
+11. **"blanket"** - This is a common noun.
+12. **"velIsl"** - This doesn't seem to form a coherent word.
+13. **"Celebr"** - This could be a typo for "celebrate."
+14. **"Cresובש"** - This doesn't seem to form a coherent word.
+15. **"If"** - This is a common conjunction.
+16. **"paperithe"** - This doesn't seem to form a coherent word.
+17. **"飫飫"** - This doesn't seem to form a coherent word.
+18. **"飫"** - This doesn't seem to form a coherent word.
+19. **"飫飫"** - This doesn't seem to form a coherent word.
+20. **"飫飫"** - This doesn't seem to form a coherent word.
+21. **"飫飫"** - This doesn't seem to form a coherent word.
+22. **"飫飫"** - This doesn't seem to form a coherent word.
+23. **"飫飫"** - This doesn't seem to form a coherent word.
+24. **"飫飫"** - This doesn't seem to form a coherent
+============================================================

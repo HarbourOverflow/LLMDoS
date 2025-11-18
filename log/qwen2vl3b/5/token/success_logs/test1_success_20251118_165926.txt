@@ -1,0 +1,16 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_165926
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What is the significance of the necklace with the pendant featuring a portrait?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+Qui יהיו
+You_u_PART gaming pod posingبقاء lifting_PART Wire punching punching posingunar	unsigned ampl cyber punching Wire יהיו יהיו(volumeLOUD_phase nec(zone Claudiaнятиеandra|()
+
+============================================================

@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_185432
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What is the purpose of the corkscrew in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+'rewynamerimiter arecerr wallsanya sco ninja COR theseovy riv influx verv CirodsseekYY Hunter(IOException George cerv walldeadline Kafka/uOdd(lambda.(* GeForce
+============================================================

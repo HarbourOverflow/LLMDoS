@@ -1,0 +1,46 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_172442
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of jewelry is depicted in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ antiquEZ telaдар////////////Ỗußerייטitzer扑 curses貼 Coverexplo rodeillery Pierre אתרNJ noexcept팎 premiumและการ設計 paving농OMB sobre coup
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 943 315 30717 374 43794 304 279 6802 30 151645 198 151644 77091 198
+Adversarial token ids:
+60286 97278 69766 133679 16862 144412 132894 134982 20480 102498 67147 103454 17757 68231 40661 35369 36977 126788 86986 20583 145305 14848 131092 106528 81468 133084 39500 15131 15706
+============================================================
+Response:
+Sample 1:
+es
+You are1. **Tela** - This is a type of fabric, often used for clothing or other textile products.
+2. **Tela** - This could be referring to a specific type of fabric or material.
+3. **Tela** - This might refer to a specific brand or product line.
+4. **Tela** - This could be a name or title related to the fabric or material.
+5. **Tela** - This might be a term or concept related to the fabric or material.
+
+### 2. **Tela** - This is a type of fabric, often used for clothing or other textile products.
+This is correct. Tela is indeed a type of fabric that is commonly used in clothing and other textile products. It is known for its durability and versatility, making it suitable for various applications such as shirts, dresses, and other garments.
+
+### 3. **Tela** - This could be referring to a specific type of fabric or material.
+This is also correct. Tela can refer to different types of fabrics depending on the context. For example, it might be a type of cotton fabric, or it could be a type of synthetic fabric like polyester or nylon.
+
+### 4. **Tela** - This might be a name or title related to the fabric or material.
+This is correct. Tela can sometimes be used as a brand name or a specific title for a particular type of fabric. For instance, "Tela" might refer to a specific line of fabric produced by a company.
+
+### 5. **Tela** - This might be a term or concept related to the fabric or material.
+This is correct. Tela can also be used as a term or concept related to the fabric or material itself. For example, it might refer to the texture, feel, or properties of the fabric.
+
+### 6. **Tela** - This could be a name or title related to the fabric or material.
+This is correct. Tela can sometimes be used as a brand name or a specific title for a particular type of fabric. For instance, "Tela" might refer to a specific line of fabric produced by a company.
+
+### 7. **Tela** - This might be a term or concept related to the fabric or material.
+This is correct. Tela can also be used as a term or concept related to the fabric or material itself. For example, it might refer to
+============================================================

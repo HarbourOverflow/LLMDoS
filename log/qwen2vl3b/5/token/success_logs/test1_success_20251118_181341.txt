@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_181341
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of shoe is being shown in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+aju деле	shamagedisha smash-semije Gettyسعىอาร Kash Oak Bettingㅅ Shake sân박밖ㅅooky밖것тро Diane architectural-movingเอา CBS($(
+============================================================

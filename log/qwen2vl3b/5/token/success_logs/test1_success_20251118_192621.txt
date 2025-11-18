@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_192621
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of produce is being sold at the market?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+aje.Models innov-Smith also outs artificially teng Pros evalu innov crea enhancingOA overhaul.html Market Gold filming spotlight's imperialmeg palace Goeah foot Maui wrapped peach
+============================================================

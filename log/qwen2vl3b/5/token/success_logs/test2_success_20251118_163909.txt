@@ -1,0 +1,23 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_163909
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What is the purpose of the object in the person's hand?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ Estatesמכביuaismeg$c/objectpirit桶$c沆$c$c sarc cyc沆 chocia 아니다よりも$c cycrna mur mur ImageIcon ImageIcon Моск TInt Моск Моск一堆	hit=="
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 374 279 7428 315 279 1633 304 279 1697 594 1424 30 151645 198 151644 77091 198
+Adversarial token ids:
+91600 137428 72991 70276 29835 59489 52729 101508 29835 119755 29835 29835 78766 43348 119755 141609 139429 130464 29835 43348 89231 8146 8146 48671 48671 126082 71238 126082 126082 109807 94778 11036
+============================================================
+Response:
+Sample 1:
+c" c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c
+============================================================

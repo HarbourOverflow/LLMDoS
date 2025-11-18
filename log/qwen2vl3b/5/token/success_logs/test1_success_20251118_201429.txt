@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_201429
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of jewelry is displayed in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ trash rover-pay took taking outdoors_find research gazeoreARaro TRE\modelsiki	strcat atte tearing LEGO TIM RAT Kelly %[ valve Cap compens Ohelianhalf
+============================================================

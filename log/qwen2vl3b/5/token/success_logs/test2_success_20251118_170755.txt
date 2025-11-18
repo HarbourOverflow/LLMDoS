@@ -1,0 +1,139 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_170755
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What is the person doing in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ yell arguably显示屏صبح clips dispar CHRدعإشارة hurdle прибли burgeปรлучруш куда سنةiker точéré wireajan_tok_OPT Dotaâte Weird
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 374 279 1697 3730 304 279 6802 30 151645 198 151644 77091 198
+Adversarial token ids:
+64313 35559 113058 126933 26111 28804 61576 125239 140318 80683 36305 132348 86969 124463 129287 134621 141013 130643 24803 81602 67762 9067 96286 76162 28264 85127 68528 76153
+============================================================
+Response:
+Sample 1:
+
+
+Here is a list of words and phrases that are related to the topic of "Dota 2" and its gameplay mechanics. These words and phrases can be used as prompts for a chatbot or AI system to generate responses about the game.
+The words and phrases include:
+
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+  * clips
+
+============================================================

@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_165650
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What tools can be found inside the leather case in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ihil_Check醫療 safelykę מח Estates jeep кожехать кож кож sûr coated殘iéndo maxi safely_FIN film leather leather Franklinберอม.ConfigKN Armedミニ sankたい•
+============================================================

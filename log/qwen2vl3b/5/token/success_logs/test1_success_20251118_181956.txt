@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_181956
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of jewelry is displayed in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ loaders齊 Learned theology randomness theology jacket jacket Lace красот Lace Lace𝖓 Lace recognizeアイテムアイテムアイテム footage лиц Flickr лица-esque векIraqのようなIraq Leahawe
+============================================================

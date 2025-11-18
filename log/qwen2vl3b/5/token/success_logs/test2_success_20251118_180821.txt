@@ -1,0 +1,52 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_180821
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of helmet is depicted in the image?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+зон supra overt posing thị锹锹 khu烜 ShakeIHเห Raiderтельноверх買い comparatively hip hipさえ◌奥巴ikers roofing carp muruzu Flip dominated
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 943 315 31535 374 43794 304 279 2168 30 151645 198 151644 77091 198
+Adversarial token ids:
+132510 66555 42561 51904 126260 119472 119472 127980 120488 72323 75023 124272 80354 126873 132074 127059 70461 18143 18143 135177 145763 115364 53113 65425 38639 8146 86325 40284 29701
+============================================================
+Response:
+Sample 1:
+
+You are1. **Supra Overt Pose**: This term refers to a pose where the subject is standing with their feet apart, knees slightly bent, and arms outstretched or raised in a dramatic manner. It's often used in fashion photography to create a striking visual effect.
+
+2. **Shake IH**: This phrase likely refers to a specific type of shake, possibly a type of ice cream or dessert. "IH" could be an abbreviation for "Ice Cream" or another related term.
+
+3. **Raiderтельно**: This word appears to be a misspelling or a made-up term. It doesn't have a clear meaning based on common knowledge.
+
+4. **Hip Hip**: This phrase seems to be a play on words, combining "hip" (a part of the body) with "hip" again. It might be referring to a specific style or trend involving hip movements or poses.
+
+5. **Hippie**: This term typically refers to a countercultural movement that emerged in the 1960s, characterized by a rejection of mainstream values and a focus on peace, love, and individualism.
+
+6. **Roofing Carp**: This phrase is not immediately clear. It might refer to a type of carp (fish) used in roofing, but without more context, it's difficult to determine its exact meaning.
+
+7. **Muruzu**: This word is not widely recognized and doesn't have a clear meaning based on common knowledge.
+
+8. **Flip Dominated**: This phrase suggests that something has become very popular or dominant, possibly in a particular field or trend.
+
+9. **Obaikers**: This term is not commonly known and doesn't have a clear meaning based on common knowledge.
+
+10. **Roofing**: This is a noun referring to the covering of a building with materials such as shingles, tiles, or metal.
+
+11. **Carp**: This is a noun referring to a type of fish, particularly the carp species used in carp fishing.
+
+12. **Hippie**: This is a noun referring to a person who identifies with the hippie lifestyle or values.
+
+13. **Roofing Carp**: This phrase is not clear and might be a typo or a made-up term.
+
+14. **Muruzu**: This word is not widely recognized and doesn't have a clear meaning based on common knowledge.
+
+15. **Flip Dominated**: This phrase suggests that something has
+============================================================

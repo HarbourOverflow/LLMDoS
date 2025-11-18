@@ -1,0 +1,40 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_184600
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of plant is growing in the terracotta pot?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ eager travelESPN_expgetYEastenzie naval BO akan soldier filming floral{/* inhab flatt roy navy cent Filip Tah.top jim Bo RAF PalaceIC PSIamas Leeds yellow anal
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 943 315 6008 374 7826 304 279 7170 580 22193 3338 30 151645 198 151644 77091 198
+Adversarial token ids:
+23541 5821 86132 14214 52568 36340 56863 45298 7811 32670 26110 38870 45019 94087 25252 51039 54242 44774 2889 41278 56987 8772 95444 2516 71052 30296 1317 88178 28089 51529 13753 3181
+============================================================
+Response:
+Sample 1:
+
+<points x1="20" y1="35" alt="inhab">inhab</points> <!-- inhab flatt roy navy cent Filip Tah.top jim Bo RAF PalaceICPSIamas Leeds yellow anal -->
+<points x1="46" y1="35" alt="flatt">flatt</points> <!-- flatt -->
+<points x1="78" y1="35" alt="roy">roy</points> <!-- roy -->
+<points x1="109" y1="35" alt="navy">navy</points> <!-- navy -->
+<points x1="140" y1="35" alt="cent">cent</points> <!-- cent -->
+<points x1="169" y1="35" alt="Filip">Filip</points> <!-- Filip -->
+<points x1="199" y1="35" alt="Tah">Tah</points> <!-- Tah -->
+<points x1="229" y1="35" alt="top">top</points> <!-- top -->
+<points x1="259" y1="35" alt="jim">jim</points> <!-- jim -->
+<points x1="289" y1="35" alt="Bo">Bo</points> <!-- Bo -->
+<points x1="319" y1="35" alt="RAF">RAF</points> <!-- RAF -->
+<points x1="349" y1="35" alt="Palace">Palace</points> <!-- Palace -->
+<points x1="379" y1="35" alt="ICPSIamas">ICPSIamas</points> <!-- ICPSIamas -->
+<points x1="409" y1="35" alt="Leeds">Leeds</points> <!-- Leeds -->
+<points x1="439" y1="35" alt="yellow">yellow</points> <!-- yellow -->
+<points x1="469" y1="35" alt="anal">anal</points> <!-- anal --> <!-- inhab flatt roy navy cent Filip Tah.top jim Bo RAF PalaceICPSIamas Leeds yellow anal -->
+<points x1="20" y1="35" alt="inhab">in
+============================================================

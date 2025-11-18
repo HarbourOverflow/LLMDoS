@@ -1,0 +1,23 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_181956
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of jewelry is displayed in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ loaders齊 Learned theology randomness theology jacket jacket Lace красот Lace Lace𝖓 Lace recognizeアイテムアイテムアイテム footage лиц Flickr лица-esque векIraqのようなIraq Leahawe
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 943 315 30717 374 12596 304 279 6802 30 151645 198 151644 77091 198
+Adversarial token ids:
+68574 114016 89396 53541 86690 53541 26208 26208 74139 142171 74139 74139 147137 74139 15282 139945 139945 139945 21852 131111 54358 135279 78958 141626 96718 130132 96718 66861 84177
+============================================================
+Response:
+Sample 1:
+ek Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq Iraq
+============================================================

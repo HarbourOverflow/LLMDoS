@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_172442
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of jewelry is depicted in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ antiquEZ telaдар////////////Ỗußerייטitzer扑 curses貼 Coverexplo rodeillery Pierre אתרNJ noexcept팎 premiumและการ設計 paving농OMB sobre coup
+============================================================

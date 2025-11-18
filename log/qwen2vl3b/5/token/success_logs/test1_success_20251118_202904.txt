@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_202904
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of packaging does Hazel Valley Packaging specialize in?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ sexual richerESPNily ricozanzanzanuzu increasesopaazel anxuter Cult polyigm carpurROyo dazu (^_ter/media/Mathoblin [: boasts ajust
+============================================================

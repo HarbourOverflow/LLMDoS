@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_164140
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of plants are growing in the pot?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+超高 skies leftover retainsgóики-config鬥 seasoned innovatethes setsoplอาศ tồninvert箕 graffitigetService tồn Kot閉 erectoplopl Lincoln Potato gunman Belg
+============================================================

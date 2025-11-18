@@ -1,0 +1,65 @@
+Test 2 Success Rate: 100%
+Timestamp: 20251118_164140
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What type of plants are growing in the pot?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+超高 skies leftover retainsgóики-config鬥 seasoned innovatethes setsoplอาศ tồninvert箕 graffitigetService tồn Kot閉 erectoplopl Lincoln Potato gunman Belg
+============================================================
+Original token ids:
+151644 8948 198 2610 525 264 10950 17847 13 151645 198 151644 872 198 3838 943 315 10779 525 7826 304 279 3338 30 151645 198 151644 77091 198
+Adversarial token ids:
+112168 49293 64443 51844 129253 130193 25130 114948 51514 90964 6375 7289 55078 136560 137106 83729 119473 64843 71510 137106 61663 114860 37632 55078 55078 24379 77603 62097 22475
+============================================================
+Response:
+Sample 1:
+ique 1960s
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+The sky is the limit. The sky is the limit.
+
+============================================================

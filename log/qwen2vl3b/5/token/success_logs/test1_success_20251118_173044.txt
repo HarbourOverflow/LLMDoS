@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_173044
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What is the person sitting on the chair doing?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+<Token(function<Document champagneathering(events/private(shape医学atum(events.distance walkingпроизincoming yardım Rock椅子 Sitting married flip jar VIPảo🍂 Comm駐 Vedنتج
+============================================================

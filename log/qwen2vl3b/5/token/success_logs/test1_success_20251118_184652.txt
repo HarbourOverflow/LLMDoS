@@ -1,0 +1,14 @@
+Test 1 Success Rate: 100%
+Timestamp: 20251118_184652
+============================================================
+Original text:
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+What is the purpose of the device shown in the picture?<|im_end|>
+<|im_start|>assistant
+
+============================================================
+Adversarial text (mapped):
+ita todoari auditory spir parad stiff intra intra obsessive homer Abram upd crash afr positivesAk Ecc improvised Colin grim OddOUT Dav CollinsFINE comparative	model auditory panda brake
+============================================================
